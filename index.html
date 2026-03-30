@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goa Local Cuisine Showcase</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        .card-img-top {
+            height: 220px;
+            object-fit: cover;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="#">Goa Cuisine</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#dishes">Dishes</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#reservation">Reservation</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <button class="btn btn-outline-light" data-bs-toggle="modal" data-bs-target="#loginModal">
+                            Login
+                        </button>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Dish Cards -->
+    <div class="container my-5" id="dishes">
+
+        <h2 class="text-center mb-4">Popular Goan Dishes</h2>
+
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+
+
+            <div class="col">
+                <div class="card h-100">
+                    <img src="FISH_CURRY.jpg" class="card-img-top">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Goan Fish Curry</h5>
+
+                        <p class="card-text">
+                            Spicy, tangy, and creamy fish curry cooked in coconut gravy.
+                        </p>
+
+                        <button class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#recipe1">
+                            View Recipe
+                        </button>
+
+                        <div class="collapse mt-2" id="recipe1">
+                            <div class="card card-body">
+                                Goan Fish Curry is a traditional dish made with fresh fish cooked in a spicy
+                                coconut-based gravy. The curry is prepared by grinding coconut, red chillies, garlic,
+                                turmeric, and tamarind or kokum into a smooth paste. This masala is cooked with a little
+                                oil and water to form a flavorful gravy, then fish pieces are added and simmered until
+                                tender.
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col">
+                <div class="card h-100">
+                    <img src="Goan_Chicken_Xacuti.jpg" class="card-img-top">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Chicken Xacuti</h5>
+
+                        <p class="card-text">
+                            A rich Goan curry with roasted coconut and aromatic spices.
+                        </p>
+
+                        <button class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#recipe2">
+                            View Recipe
+                        </button>
+
+                        <div class="collapse mt-2" id="recipe2">
+                            <div class="card card-body">
+                                Goan Xacuti is a traditional Goan curry known for its rich flavor made with roasted
+                                coconut, red chillies and spices cooked with chicken or mutton.
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col">
+                <div class="card h-100">
+                    <img src="Crab_Xec_Xec.jpg" class="card-img-top">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Crab Xec Xec</h5>
+
+                        <p class="card-text">
+                            Goan crab curry cooked with roasted coconut masala.
+                        </p>
+
+                        <button class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#recipe3">
+                            View Recipe
+                        </button>
+
+                        <div class="collapse mt-2" id="recipe3">
+                            <div class="card card-body">
+                                Crab Xec Xec is a popular Goan seafood dish made with roasted coconut, spices and fresh
+                                crab cooked in thick masala.
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col">
+                <div class="card h-100">
+                    <img src="Fried_Squid.jpg" class="card-img-top">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Squids Fry</h5>
+
+                        <p class="card-text">
+                            Coastal-style squid fried with spices until crispy.
+                        </p>
+
+                        <button class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#recipe4">
+                            View Recipe
+                        </button>
+
+                        <div class="collapse mt-2" id="recipe4">
+                            <div class="card card-body">
+                                Fried squid is made by coating squid rings in flour and spices and frying them until
+                                crispy and golden.
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col">
+                <div class="card h-100">
+                    <img src="Chavli_Alsande.jpg" class="card-img-top">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Alsande Tonak</h5>
+
+                        <p class="card-text">
+                            Goan curry made with cowpeas and coconut masala.
+                        </p>
+
+                        <button class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#recipe5">
+                            View Recipe
+                        </button>
+
+                        <div class="collapse mt-2" id="recipe5">
+                            <div class="card card-body">
+                                Cowpeas cooked with coconut, onion and spices to create a delicious Goan curry.
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col">
+                <div class="card h-100">
+                    <img src="Khatkhate.jpg" class="card-img-top">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Khatkhate</h5>
+
+                        <p class="card-text">
+                            Traditional Goan mixed vegetable stew prepared during festivals.
+                        </p>
+
+                        <button class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#recipe6">
+                            View Recipe
+                        </button>
+
+                        <div class="collapse mt-2" id="recipe6">
+                            <div class="card card-body">
+                                Khatkhate is a traditional Goan vegetable stew made with pumpkin, drumsticks, raw banana
+                                and coconut.
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+
+
+    <!-- Reservation Form -->
+    <div class="container my-5" id="reservation">
+
+        <h2 class="text-center mb-4">Table Reservation</h2>
+
+        <form id="reservationForm">
+
+            <div class="mb-3">
+                <label class="form-label">Name</label>
+                <input type="text" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Number of Guests</label>
+                <input type="number" class="form-control" required>
+            </div>
+
+            <button type="submit" class="btn btn-success">
+                Reserve Table
+            </button>
+
+        </form>
+
+    </div>
+
+
+    <!-- Login Modal -->
+    <div class="modal fade" id="loginModal">
+
+        <div class="modal-dialog">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Login</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <form id="loginForm">
+
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Password</label>
+                            <input type="password" class="form-control" required>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100">
+                            Login
+                        </button>
+
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const loginForm = document.getElementById("loginForm");
+
+            loginForm.addEventListener("submit", function (event) {
+
+                event.preventDefault();
+
+                alert("Login Successful!");
+
+                const modal = bootstrap.Modal.getInstance(document.getElementById("loginModal"));
+                modal.hide();
+
+                loginForm.reset();
+
+            });
+
+
+            const reservationForm = document.getElementById("reservationForm");
+
+            reservationForm.addEventListener("submit", function (event) {
+
+                event.preventDefault();
+
+                alert("Reservation Successful!");
+
+                reservationForm.reset();
+
+            });
+
+        });
+
+    </script>
+
+</body>
+
+</html>
